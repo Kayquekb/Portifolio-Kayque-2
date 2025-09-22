@@ -1,0 +1,133 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #161515;
+  color: #fff;
+  line-height: 1.6;
+  background: #1c1818;
+  background: linear-gradient(90deg, rgba(28, 24, 24, 1) 26%, rgba(41, 40, 9, 1) 100%);
+}
+
+.container {
+  max-width: 930px;
+  margin: auto;
+  padding: 2rem;
+} 
+
+header {
+  background-color: #FFD300;
+  color: #000;
+  text-align: center;
+  padding: 3rem 0;
+  background: #fca800;
+  background: linear-gradient(90deg, rgba(252, 168, 0, 1) 0%, rgba(255, 211, 0, 1) 57%);
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+
+
+.about h2,
+.projects h2,
+.links h2 {
+  color: #FFD300;
+}
+
+.projects ul {
+  list-style: none;
+  padding-left: 1rem;
+}
+
+.projects li {
+  margin-bottom: 3rem;
+  font-size: 20px;
+}
+
+
+.social-links {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  margin-left: 300px;
+}
+
+.social-links a {
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  transition: background 0.3s ease;
+  
+}
+
+.spotify {
+  background-color: #1DB954;
+  color: #fff;
+  padding: 0.8rem 1.2rem;
+}
+
+.spotify:hover {
+  background-color: #118a3c;
+  text-align: center;
+  
+}
+
+.youtube {
+  background-color: #FF0000;
+  color: #fff;
+  padding: 0.3rem 0.8rem;
+}
+
+.youtube:hover {
+  background-color: #9c0404;
+}
+
+footer {
+  background-color: #111;
+  text-align: center;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+
+img{
+    width: 30rem;
+    align-items: start;
+    display: flex;
+    margin-top: 30px;
+    border-radius: 40px;
+}
+
+img:hover{
+  opacity: 80%;
+  transition: 0.3s;
+}
+
+a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+.container2 {
+  max-width: 930px;
+  padding: 2rem;
+  text-align: center;
+  align-items: center;
+  margin: auto;
+} 
